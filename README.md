@@ -119,6 +119,8 @@ cd autatiza-o-do-github-subir-projetos
 
 > 💡 Não tem o `git` ainda? Use a **Opção A** (ZIP).
 
+> 💡 Apareceu `Permissão negada` ao rodar `./instalar.sh`? Digite `bash instalar.sh` no lugar — funciona do mesmo jeito.
+
 ---
 
 ## ▶️ Etapa 3: Abrir o programa
@@ -128,8 +130,7 @@ Escolha **um** dos jeitos:
 - **Pelo menu de aplicativos:** procure por **Subir no GitHub**.
 - **Pelo botão direito:** no gerenciador de arquivos, clique com o botão direito na pasta do seu projeto →
   **Scripts** → **Enviar para o GitHub**.
-- **Pelo terminal:** dentro do projeto, digite `subir-github-gui` e aperte Enter, la amostarar todos os arquivos
- que esta no projeto e que serão enviado para o github.
+- **Pelo terminal: dentro do projeto, digite subir-github-gui e aperte Enter. Lá, ele mostrará todos os arquivos que estão no projeto e que serão enviados para o GitHub.
 
 A janela colorida vai abrir. 🎉
 

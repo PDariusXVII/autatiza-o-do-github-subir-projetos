@@ -128,7 +128,8 @@ Escolha **um** dos jeitos:
 - **Pelo menu de aplicativos:** procure por **Subir no GitHub**.
 - **Pelo botão direito:** no gerenciador de arquivos, clique com o botão direito na pasta do seu projeto →
   **Scripts** → **Enviar para o GitHub**.
-- **Pelo terminal:** dentro de qualquer pasta, digite `subir-github-gui` e aperte Enter.
+- **Pelo terminal:** dentro do projeto, digite `subir-github-gui` e aperte Enter, la amostarar todos os arquivos
+ que esta no projeto e que serão enviado para o github.
 
 A janela colorida vai abrir. 🎉
 

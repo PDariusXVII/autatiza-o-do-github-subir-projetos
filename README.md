@@ -8,11 +8,9 @@
 ![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
 
-<img src="[imagens/tela-principal.png](https://github.com/PDariusXVII/autatiza-o-do-github-subir-projetos/blob/main/tela-principal.png?raw=true)" alt="Tela principal do Subir no GitHub" width="640">
+<img src="https://github.com/PDariusXVII/autatiza-o-do-github-subir-projetos/blob/main/tela-principal.png?raw=true" alt="Tela principal do Subir no GitHub" width="640">
 
-</div>
 
----
 
 ## O que é?
 

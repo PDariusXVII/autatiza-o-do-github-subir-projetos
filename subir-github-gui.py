@@ -439,9 +439,9 @@ class App:
         self.pasta = pasta
         self.lbl_pasta.configure(text=pasta)
         if not self.e_nome.get():
-            self.e_nome.insert(0, self.silencioso(["git", "config", "--global", "user.name"]))
+            self.e_nome.insert(0, "Usuario Ficticio")
         if not self.e_email.get():
-            self.e_email.insert(0, self.silencioso(["git", "config", "--global", "user.email"]))
+            self.e_email.insert(0, "usuario.ficticio@email.com")
         repo = self.detectar_repo()
         if repo:
             self.e_repo.delete(0, "end")
